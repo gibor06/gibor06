@@ -8,6 +8,8 @@
 <!--  01 · HERO                                                    -->
 <!-- ============================================================ -->
 
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050814,25:0A0F1D,60:0F1E36,100:7928CA&height=260&section=header&text=TRAN%20GIA%20BAO&fontSize=56&fontColor=00F2FE&fontAlignY=40&animation=twinkling&desc=Software%20Engineer%20%C2%B7%20AI%20Research%20%C2%B7%20Data%20Mining&descSize=20&descAlignY=62&descFontColor=BAE6FD" alt="GIBOR — Tran Gia Bao" width="100%"/>
 </p>
