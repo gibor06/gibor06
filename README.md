@@ -1,22 +1,20 @@
 <h1 id="top" align="center">
   <a href="./img/Nen/gibor-neon-name.svg" target="_blank" rel="noopener noreferrer"><img src="./img/Nen/gibor-neon-name.svg" width="480" alt="Trần Gia Bảo"></a><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h1>
 
-<table>
-  <tr>
-    <td width="68%" valign="middle">
-      <p><strong>Full Stack Developer</strong> · Ho Chi Minh City, Vietnam</p>
-      <p>I'm a third-year IT student at HUIT and a software development collaborator at Uptech. I build web applications for sales and operations, integrate digital signing, and develop content management tools.</p>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <a href="./img/Nen/gibor-live-room.svg" target="_blank" rel="noopener noreferrer">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./img/Nen/gibor-live-room.png">
-          <img src="./img/Nen/gibor-live-room.svg" width="220" alt="GIBOR06 coding in a rainy room beside a sleeping cat">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="./img/Nen/gibor-live-room.svg" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./img/Nen/gibor-live-room.png">
+      <img src="./img/Nen/gibor-live-room.svg" width="220" align="right" hspace="12" alt="GIBOR06 coding in a rainy room beside a sleeping cat">
+    </picture>
+  </a>
+  <strong>Full Stack Developer</strong> · Ho Chi Minh City, Vietnam
+</p>
+
+<p>
+  I'm a third-year IT student at HUIT and a software development collaborator at Uptech. I build web applications for sales and operations, integrate digital signing, and develop content management tools.
+  <br clear="all">
+</p>
 
 <p align="center">
   <a href="https://gibor06.github.io/" target="_blank" rel="noopener noreferrer"><img src="./img/contact/portfolio.svg" width="84" height="24" align="middle" alt="Portfolio"></a>
@@ -209,151 +207,91 @@ Both papers were presented at the 19th National Conference on Information Techno
 
 <table width="100%" cellspacing="6" cellpadding="2">
   <tr>
-    <td width="33%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/01-it-support.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/01-it-support.jpg" width="100%" loading="lazy" alt="Google IT Support Professional Certificate"></a><br>
-            <strong>IT Support</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="33%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/01-it-support.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/01-it-support.jpg" width="136" loading="lazy" alt="Google IT Support Professional Certificate"></a><br>
+      <strong>IT Support</strong>
     </td>
-    <td width="33%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/02-data-analytics.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/02-data-analytics.jpg" width="100%" loading="lazy" alt="Google Data Analytics Professional Certificate"></a><br>
-            <strong>Data Analytics</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="33%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/02-data-analytics.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/02-data-analytics.jpg" width="136" loading="lazy" alt="Google Data Analytics Professional Certificate"></a><br>
+      <strong>Data Analytics</strong>
     </td>
-    <td width="33%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" width="100%" loading="lazy" alt="Google Advanced Data Analytics Professional Certificate"></a><br>
-            <strong>Advanced Data Analytics</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="33%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" width="136" loading="lazy" alt="Google Advanced Data Analytics Professional Certificate"></a><br>
+      <strong>Advanced Data Analytics</strong>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify IT Support on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify IT Support on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify Data Analytics on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify Data Analytics on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/9VAR4VT8JLRM" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify Advanced Data Analytics on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/9VAR4VT8JLRM" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify Advanced Data Analytics on Coursera"></a>
     </td>
   </tr>
 </table>
 
 <table width="100%" cellspacing="6" cellpadding="2">
   <tr>
-    <td width="33%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/04-business-intelligence.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/04-business-intelligence.jpg" width="100%" loading="lazy" alt="Google Business Intelligence Professional Certificate"></a><br>
-            <strong>Business Intelligence</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="33%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/04-business-intelligence.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/04-business-intelligence.jpg" width="136" loading="lazy" alt="Google Business Intelligence Professional Certificate"></a><br>
+      <strong>Business Intelligence</strong>
     </td>
-    <td width="33%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/05-cybersecurity.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/05-cybersecurity.jpg" width="100%" loading="lazy" alt="Google Cybersecurity Professional Certificate"></a><br>
-            <strong>Cybersecurity</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="33%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/05-cybersecurity.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/05-cybersecurity.jpg" width="136" loading="lazy" alt="Google Cybersecurity Professional Certificate"></a><br>
+      <strong>Cybersecurity</strong>
     </td>
-    <td width="33%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/06-ux-design.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/06-ux-design.jpg" width="100%" loading="lazy" alt="Google UX Design Professional Certificate"></a><br>
-            <strong>UX Design</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="33%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/06-ux-design.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/06-ux-design.jpg" width="136" loading="lazy" alt="Google UX Design Professional Certificate"></a><br>
+      <strong>UX Design</strong>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/6IK78EMEJHXL" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify Business Intelligence on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/6IK78EMEJHXL" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify Business Intelligence on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/HB7ZX6DJR656" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify Cybersecurity on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/HB7ZX6DJR656" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify Cybersecurity on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/ADDY4STVO74A" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify UX Design on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/ADDY4STVO74A" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify UX Design on Coursera"></a>
     </td>
   </tr>
 </table>
 
 <table width="100%" cellspacing="6" cellpadding="2">
   <tr>
-    <td width="25%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/07-project-management.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/07-project-management.jpg" width="100%" loading="lazy" alt="Google Project Management Professional Certificate"></a><br>
-            <strong>Project Management</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="25%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/07-project-management.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/07-project-management.jpg" width="100" loading="lazy" alt="Google Project Management Professional Certificate"></a><br>
+      <strong>Project Management</strong>
     </td>
-    <td width="25%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/08-ai.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/08-ai.jpg" width="100%" loading="lazy" alt="Google AI Professional Certificate"></a><br>
-            <strong>AI</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="25%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/08-ai.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/08-ai.jpg" width="100" loading="lazy" alt="Google AI Professional Certificate"></a><br>
+      <strong>AI</strong>
     </td>
-    <td width="25%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="100%" loading="lazy" alt="Google Digital Marketing &amp; E-commerce Professional Certificate"></a><br>
-            <strong>Digital Marketing &amp; E-commerce</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="25%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="100" loading="lazy" alt="Google Digital Marketing &amp; E-commerce Professional Certificate"></a><br>
+      <strong>Digital Marketing &amp; E-commerce</strong>
     </td>
-    <td width="25%" align="center" valign="top">
-      <table width="100%" border="1" frame="void" cellspacing="0" cellpadding="6">
-        <tr>
-          <td align="center">
-            <a href="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="100%" loading="lazy" alt="Google IT Automation with Python Professional Certificate"></a><br>
-            <strong>IT Automation with Python</strong>
-          </td>
-        </tr>
-      </table>
+    <td width="25%" align="center" valign="top" style="border: 1px solid #657183;">
+      <a href="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="100" loading="lazy" alt="Google IT Automation with Python Professional Certificate"></a><br>
+      <strong>IT Automation with Python</strong>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/CMV2EN0PYH48" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify Project Management on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/CMV2EN0PYH48" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify Project Management on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/6K999EVPU1V0" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify AI on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/6K999EVPU1V0" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify AI on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify Digital Marketing &amp; E-commerce on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify Digital Marketing &amp; E-commerce on Coursera"></a>
     </td>
     <td align="center">
-      <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="126" alt="Verify IT Automation with Python on Coursera"></a>
+      <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify-on-coursera.svg" width="100" alt="Verify IT Automation with Python on Coursera"></a>
     </td>
   </tr>
 </table>
