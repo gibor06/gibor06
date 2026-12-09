@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="68" viewBox="0 0 136 68" text-anchor="middle" font-family="system-ui, sans-serif">
+  <style>.name{fill:#edf3fb}@media(prefers-color-scheme:light){.name{fill:#202d3a}}</style>
+  <text class="name" x="68" y="15" font-size="10" font-weight="700">Advanced Data</text>
+  <text class="name" x="68" y="28" font-size="10" font-weight="700">Analytics</text>
+  <rect x="8" y="46" width="120" height="20" rx="5" fill="#0056d2"/>
+  <text x="68" y="60" fill="white" font-size="10" font-weight="700">Verify on Coursera</text>
+</svg>
