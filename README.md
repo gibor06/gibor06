@@ -37,18 +37,15 @@
 
 <h2 id="education"><img src="./img/headings/education.svg" alt="Education"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
 
-<table align="center" cellspacing="10">
-  <tr>
-    <td align="center" valign="middle">
-      <a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="./img/education/huit-seal.svg" width="64" height="64" alt="HUIT seal"></a>
-    </td>
-    <td valign="middle">
-      <strong>Ho Chi Minh City University of Industry and Trade (HUIT)</strong><br>
-      2024–2028<br>
-      <strong>Information Technology</strong> &nbsp;<img src="./img/education/gpa.svg" width="96" height="22" align="middle" alt="GPA 3.78/4.0">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="./img/education/huit-seal.svg" width="52" height="52" align="middle" alt="HUIT seal"></a>
+  &nbsp;<strong>Ho Chi Minh City University of Industry and Trade (HUIT)</strong>
+</p>
+
+<p align="center">
+  2024–2028 · <strong>Information Technology</strong>
+  &nbsp;<img src="./img/education/gpa.svg" width="96" height="22" align="middle" alt="GPA 3.78/4.0">
+</p>
 
 <h2 id="experience"><img src="./img/headings/experience.svg" alt="Experience"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
 
