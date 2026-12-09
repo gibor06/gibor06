@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="6" viewBox="0 0 1000 6" preserveAspectRatio="none">
+  <style>
+    .sweep { opacity: 0; }
+    @keyframes led-sweep {
+      0% { transform: translateX(-220px); }
+      70%, 100% { transform: translateX(1000px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { opacity: .85; animation: led-sweep 10s linear infinite; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="led" x2="100%" y2="0%">
+      <stop stop-color="#8a72ff"/>
+      <stop offset=".58" stop-color="#65c9fa"/>
+      <stop offset="1" stop-color="#d4f8ff"/>
+    </linearGradient>
+    <linearGradient id="shine" x2="100%" y2="0%">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect y="1" width="1000" height="4" fill="url(#led)" opacity=".16"/>
+  <rect y="2" width="1000" height="2" fill="url(#led)"/>
+  <rect class="sweep" y="2" width="220" height="2" fill="url(#shine)"/>
+</svg>

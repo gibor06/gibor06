@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="124" viewBox="0 0 640 124">
+  <title>Trần Gia Bảo</title>
+  <style>
+    .led-fill { fill: url(#led-dark); }
+    @keyframes led-type {
+      from { clip-path: inset(0 90% 0 0); }
+      to { clip-path: inset(0); }
+    }
+    @keyframes led-flicker {
+      0%, 100% { opacity: 1; }
+      24%, 64% { opacity: .42; }
+      34%, 74% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .typing { animation: led-type 1.8s steps(14, end) both; }
+      .letters { animation: led-flicker 3.5s ease-in-out 1.8s infinite; }
+    }
+    @media (prefers-color-scheme: light) {
+      .led-fill { fill: url(#led-light); }
+    }
+  </style>
+  <defs>
+    <pattern id="pixels" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.55" fill="white"/>
+    </pattern>
+    <linearGradient id="led-dark" x2="100%" y2="0%">
+      <stop stop-color="#f697ff"/>
+      <stop offset=".5" stop-color="#c2aeff"/>
+      <stop offset="1" stop-color="#67f5ff"/>
+    </linearGradient>
+    <linearGradient id="led-light" x2="100%" y2="0%">
+      <stop stop-color="#92217f"/>
+      <stop offset=".52" stop-color="#5d35bb"/>
+      <stop offset="1" stop-color="#00758b"/>
+    </linearGradient>
+    <text id="name" x="320" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+          font-size="76" font-weight="800" letter-spacing="2">Trần Gia Bảo</text>
+    <mask id="letter-pixels" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="124">
+      <use href="#name" fill="url(#pixels)"/>
+    </mask>
+    <filter id="halo" x="-20%" y="-55%" width="140%" height="210%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <g id="led-name">
+      <use href="#name" fill="url(#led-dark)" opacity=".36" filter="url(#halo)"/>
+      <rect class="led-fill" width="640" height="124" mask="url(#letter-pixels)"/>
+    </g>
+  </defs>
+  <g class="typing">
+    <use class="letters" href="#led-name"/>
+  </g>
+</svg>
