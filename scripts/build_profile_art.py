@@ -140,45 +140,40 @@ def hero():
 
 
 # ---------- section banners: one camera shot of the room each ----------
-BANNERS = {  # name: (heading, left, top, source width)
-    "education": ("Education", 560, 290, 330),
-    "experience": ("Experience", 120, 150, 500),
-    "projects": ("Projects", 925, 395, 480),
-    "skills": ("Skills", 900, 560, 560),
-    "publications": ("Publications", 480, 372, 350),
-    "awards": ("Awards", 890, 205, 590),
-    "certificates": ("Certificates", 830, 700, 420),
-    "activity": ("GitHub activity", 1060, 500, 330),
-    "goodnight": ("Thanks for stopping by", 190, 535, 400),
+BANNERS = {  # name: (heading, left, centre y, width) of the shot, in room pixels
+    "education": ("Education", 346, 318, 560),
+    "experience": ("Experience", 0, 235, 640),
+    "projects": ("Projects", 822, 470, 640),
+    "skills": ("Skills", 772, 650, 640),
+    "publications": ("Publications", 276, 430, 560),
+    "awards": ("Awards", 809, 290, 680),
+    "certificates": ("Certificates", 783, 750, 620),
+    "activity": ("GitHub activity", 956, 545, 560),
+    "goodnight": ("Thanks for stopping by", 54, 585, 600),
 }
 
 
-def banner(name, heading, left, top, sw):
-    W, H, PW = 1280, 168, 640
-    sh = round(sw * H / PW)
-    crop = ROOM.crop((left, top, left + sw, top + sh)).resize((PW, H), Image.LANCZOS)
-    base = Image.new("RGBA", (PW, H), NIGHT)
-    base.alpha_composite(crop)
-    # pixel dissolve into the night colour, instead of a smooth gradient
-    r, u = random.Random(name), 10
-    d = ImageDraw.Draw(base)
-    for x in range(0, 260, u):
-        for y in range(0, H, u):
-            if r.random() > (x / 260) ** 1.1:
-                d.rectangle((x, y, x + u - 1, y + u - 1), fill=NIGHT)
+def banner(name, heading, left, cy, sw):
+    W, H, PW = 1280, 168, 800
+    top = round(cy - sw * H / PW / 2)
+    room = Image.new("RGBA", ROOM.size, NIGHT)
+    room.alpha_composite(ROOM)
+    shot = room.crop((left, top, left + sw, top + round(sw * H / PW))).convert("RGB")
     cell = 3 if len(heading) > 16 else 4
     # fixed top, so headings with descenders still share a baseline
-    t, *_ = pixel_text(heading, 17, cell, 48, 64 if cell == 3 else 58, CREAM, "#6b3f45")
-    extra = ""
-    style = ""
+    t, *_ = pixel_text(heading, 17, cell, 48, 64 if cell == 3 else 58, CREAM, "#120e20")
+    extra = style = ""
     if name == "goodnight":
-        z = pixel_text("z", 11, 4, 1100, 44, LAMP)[0] + pixel_text("z", 11, 3, 1132, 24, LAMP)[0]
+        z = pixel_text("z", 11, 3, 1052, 34, LAMP)[0] + pixel_text("z", 11, 2, 1082, 16, LAMP)[0]
         extra = f'<g class="z">{z}</g>'
-        style = "@media(prefers-reduced-motion:no-preference){.z{animation:z 3.6s steps(6) infinite}}@keyframes z{0%{opacity:0;transform:translate(0,16px)}40%{opacity:1}100%{opacity:0;transform:translate(12px,-16px)}}"
+        style = "@media(prefers-reduced-motion:no-preference){.z{animation:z 3.6s steps(6) infinite}}@keyframes z{0%{opacity:0;transform:translate(0,10px)}40%{opacity:1}100%{opacity:0;transform:translate(8px,-8px)}}"
+    stops = "".join(f'<stop offset="{o}" stop-color="{NIGHT}" stop-opacity="{a}"/>'
+                    for o, a in ((0, 1), (.12, .96), (.3, .75), (.5, .36), (.7, .1), (.85, 0)))
     svg(name, W, H, heading,
         f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{NIGHT}"/>'
-        f'<image x="{W-PW}" width="{PW}" height="{H}" href="{uri(base.convert("RGB"), 86)}"/>{t}{extra}</g>',
-        style, f'<clipPath id="c"><rect width="{W}" height="{H}" rx="14"/></clipPath>')
+        f'<image x="{W-PW}" width="{PW}" height="{H}" href="{uri(shot, 90)}"/>'
+        f'<rect x="{W-PW-1}" width="{PW+1}" height="{H}" fill="url(#f)"/>{t}{extra}</g>',
+        style, f'<linearGradient id="f">{stops}</linearGradient><clipPath id="c"><rect width="{W}" height="{H}" rx="14"/></clipPath>')
 
 
 # ---------- hanging wooden signs, like the GIBOR06 one ----------
