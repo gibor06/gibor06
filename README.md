@@ -1,220 +1,198 @@
-<h1 id="top" align="center">
-  <a href="./img/Nen/gibor-neon-name.svg" target="_blank" rel="noopener noreferrer"><img src="./img/Nen/gibor-neon-name.svg" width="480" alt="Trần Gia Bảo"></a><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h1>
+<h1 id="top"><img src="./img/room/hero.svg" width="100%" alt="Trần Gia Bảo, Full Stack Developer. A pixel-art room on a rainy Saigon night: coding at a desk while a cat sleeps by the window."></h1>
+
+I build web applications for sales and operations teams, integrate digital signing, and develop content management tools. I'm a third-year IT student at HUIT in Ho Chi Minh City and a software development collaborator at Uptech.
+
+<p align="center">
+  <a href="https://gibor06.github.io/" target="_blank" rel="noopener noreferrer"><img src="./img/room/sign-portfolio.svg" width="23%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gibor06/" target="_blank" rel="noopener noreferrer"><img src="./img/room/sign-linkedin.svg" width="23%" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/gibor06" target="_blank" rel="noopener noreferrer"><img src="./img/room/sign-facebook.svg" width="23%" alt="Facebook"></a>
+  <a href="mailto:gibor06.dev@gmail.com"><img src="./img/room/sign-email.svg" width="23%" alt="Email"></a>
+</p>
+
+<h2 id="experience"><img src="./img/room/experience.svg" width="100%" alt="Experience"></h2>
+
+### <img src="./img/room/logo-uptech.svg" width="32" align="middle" alt=""> Uptech Technology Solutions Co., Ltd.
+
+Software Development Collaborator, August 2026 to present
+
+- **Employee skills page: 5.69 s down to 97–106 ms** in local tests, by optimizing SQLite reads.
+- **Security:** fixed seven issues and added regression tests for them.
+- **Uptech CRM:** built workflows for lead intake, quotations, receipt tracking, service handover, and renewal commissions. After the Cloudflare migration, fixed finance confirmation submissions while keeping server-side authorization checks.
+- **MISA eSign:** integrated digital signing for quotations, with version checks, transaction ID tracking, and provider error handling.
+
+<a href="https://hdbs.vn" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-hds-ipo.svg" width="36%" align="left" alt="HDS IPO (HDBS) logo on a monitor"></a>
+
+### [HDS IPO (HDBS)](https://hdbs.vn)
+
+Client work at Uptech
+
+Built the IPO landing page and its content editor, and configured the IIS reverse proxy.
+
+<br clear="all">
+
+<a href="https://firebeat.uptech.vn" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-hanoi-firebeat.svg" width="36%" align="left" alt="Hanoi Firebeat logo on a monitor"></a>
+
+### [Hanoi Firebeat](https://firebeat.uptech.vn)
+
+Client work at Uptech
+
+Built sponsorship and exhibitor pages, added a CMS content review workflow, and synchronized exhibitor logos.
+
+<br clear="all">
+
+<h2 id="projects"><img src="./img/room/projects.svg" width="100%" alt="Projects"></h2>
+
+<a href="https://uniwallet.site" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-uniwallet.svg" width="36%" align="left" alt="UniWallet logo on a monitor"></a>
+
+### [UniWallet](https://uniwallet.site)
+
+Full Stack Developer. Laravel, PHP, Blade, Bootstrap 5, MySQL
+
+A multi-wallet platform that connects MoMo, ZaloPay, and VNPay for top-ups, withdrawals, transfers, and bill payments.
+
+<br clear="all">
+
+<a href="https://marketai.site" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-markai.svg" width="36%" align="left" alt="MarkAI logo on a monitor"></a>
+
+### [MarkAI](https://marketai.site)
+
+Developer. React, TypeScript, Vite, Python, FastAPI, SQLAlchemy, SQLite
+
+A management platform for small shops: point of sale, products, inventory, orders, revenue, and profit.
+
+<br clear="all">
+
+<h2 id="technical-skills"><img src="./img/room/skills.svg" width="100%" alt="Skills"></h2>
 
 <p>
-  <a href="./img/Nen/gibor-live-room.svg" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./img/Nen/gibor-live-room.png">
-      <img src="./img/Nen/gibor-live-room.svg" width="220" align="right" hspace="12" alt="GIBOR06 coding in a rainy room beside a sleeping cat">
-    </picture>
-  </a>
-  <strong>Full Stack Developer</strong> · Ho Chi Minh City, Vietnam
+  <strong>Languages</strong><br>
+  <img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" width="44" height="44" alt="C#" title="C#">
+  <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="44" height="44" alt="C" title="C">
+  <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="44" height="44" alt="C++" title="C++">
+  <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="44" height="44" alt="Python" title="Python">
+  <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="44" height="44" alt="JavaScript" title="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="44" height="44" alt="TypeScript" title="TypeScript">
+  <img src="./img/skills/sql.svg" width="44" height="44" alt="SQL" title="SQL">
+  <img src="./img/skills/xaml.svg" width="44" height="44" alt="XAML" title="XAML">
 </p>
 
 <p>
-  I'm a third-year IT student at HUIT and a software development collaborator at Uptech. I build web applications for sales and operations, integrate digital signing, and develop content management tools.
-  <br clear="all">
+  <strong>Front end</strong><br>
+  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="44" height="44" alt="React" title="React">
+  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="44" height="44" alt="Next.js" title="Next.js">
+  <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="44" height="44" alt="HTML" title="HTML">
+  <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="44" height="44" alt="CSS" title="CSS">
+  <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" width="44" height="44" alt="Bootstrap" title="Bootstrap">
 </p>
 
-<p align="center">
-  <a href="https://gibor06.github.io/" target="_blank" rel="noopener noreferrer"><img src="./img/contact/portfolio.svg" width="84" height="24" align="middle" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/gibor06/" target="_blank" rel="noopener noreferrer"><img src="./img/contact/linkedin.svg" width="78" height="24" align="middle" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/gibor06" target="_blank" rel="noopener noreferrer"><img src="./img/contact/facebook.svg" width="78" height="24" align="middle" alt="Facebook"></a>
-  <a href="mailto:gibor06.dev@gmail.com"><img src="./img/contact/email.svg" width="60" height="24" align="middle" alt="Email"></a>
-  &nbsp;
-  <a href="https://komarev.com/ghpvc/?username=gibor06&amp;color=7928CA&amp;style=flat-square&amp;label=Profile+Views" target="_blank" rel="noopener noreferrer"><img src="https://komarev.com/ghpvc/?username=gibor06&amp;color=7928CA&amp;style=flat-square&amp;label=Profile+Views" height="24" alt="Profile views" align="middle"></a>
+<p>
+  <strong>Back end</strong><br>
+  <img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" width="44" height="44" alt=".NET" title=".NET">
+  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="44" height="44" alt="Node.js" title="Node.js">
+  <img src="./img/skills/aspnet.svg" width="44" height="44" alt="ASP.NET" title="ASP.NET">
+  <img src="./img/skills/framework.svg" width="44" height="44" alt=".NET Framework" title=".NET Framework">
+  <img src="./img/skills/mvvm.svg" width="44" height="44" alt="MVVM" title="MVVM">
 </p>
 
-<p align="center">
-  <a href="#education">Education</a> ·
-  <a href="#experience">Experience</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#technical-skills">Skills</a> ·
-  <a href="#publications">Publications</a> ·
-  <a href="#achievements">Achievements</a> ·
-  <a href="#certificates">Certificates</a>
+<p>
+  <strong>Data</strong><br>
+  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="44" height="44" alt="MySQL" title="MySQL">
+  <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="44" height="44" alt="SQLite" title="SQLite">
+  <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="44" height="44" alt="Firebase" title="Firebase">
+  <img src="./img/skills/sql-server.svg" width="44" height="44" alt="SQL Server" title="SQL Server">
 </p>
 
-<h2 id="education"><img src="./img/headings/education.svg" alt="Education"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
-
-<p align="center">
-  <a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="./img/education/huit-seal.svg" width="52" height="52" align="middle" alt="HUIT seal"></a>
-  &nbsp;<strong>Ho Chi Minh City University of Industry and Trade (HUIT)</strong>
+<p>
+  <strong>Tools and hosting</strong><br>
+  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="44" height="44" alt="Git" title="Git">
+  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="44" height="44" alt="GitHub" title="GitHub">
+  <img src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" width="44" height="44" alt="Visual Studio" title="Visual Studio">
+  <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="44" height="44" alt="Visual Studio Code" title="Visual Studio Code">
+  <img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" width="44" height="44" alt="Vercel" title="Vercel">
+  <img src="./img/skills/render.svg" width="44" height="44" alt="Render" title="Render">
 </p>
 
+<h2 id="publications"><img src="./img/room/publications.svg" width="100%" alt="Publications"></h2>
+
+Two papers presented at FAIR XIX (2026), the 19th National Conference on Information Technology.
+
+- **SFT: Fourier-Guided Starfish Optimization for 3D E-Commerce Packing**, lead author
+- **Genetic Starfish Optimization for Constrained Three-Dimensional Truck Loading**, co-author
+
 <p align="center">
-  2024–2028 · <strong>Information Technology</strong>
-  &nbsp;<img src="./img/education/gpa.svg" width="96" height="22" align="middle" alt="GPA 3.78/4.0">
+  <a href="./img/thanhTich_2026/Fair2026%20%282%29.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-fair-sft.svg" width="48%" alt="FAIR XIX certificate for the SFT paper"></a>
+  <a href="./img/thanhTich_2026/Fair2026%20%281%29.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-fair-truck-loading.svg" width="48%" alt="FAIR XIX certificate for the truck loading paper"></a>
 </p>
 
-<h2 id="experience"><img src="./img/headings/experience.svg" alt="Experience"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
+<h2 id="achievements"><img src="./img/room/awards.svg" width="100%" alt="Awards"></h2>
 
-### <a href="./img/experience/uptech.png" target="_blank" rel="noopener noreferrer"><img src="./img/experience/uptech.png" width="48" align="middle" alt="Uptech logo"></a> Uptech Technology Solutions Co., Ltd.
-
-**Software Development Collaborator · Aug 2026–Present**
-
-- **Uptech CRM** · Built workflows for lead intake, quotations, receipt tracking, service handover, and renewal commissions. After the Cloudflare migration, fixed finance confirmation form submissions while preserving server-side authorization checks.
-- **Performance and security** · Optimized SQLite reads, reducing employee skills page latency from 5.69 s to 97–106 ms in local tests. Fixed seven security issues and added regression tests.
-- **MISA eSign** · Integrated digital signing for quotations with version checks, transaction ID tracking, and provider error handling.
+- **HUIT Student Scientific Research Competition, April 2026:** university-level finalist and Faculty of Information Technology consolation prize
+- **HUIT Student Scientific Research Competition, May 2025:** university-level consolation prize
+- **HUIT Database Design, December 2025:** consolation prize
+- **HUIT Data Science Competition, December 2025:** finalist with two projects, rice pest detection and skin cancer classification
 
 <p align="center">
-  <a href="https://hdbs.vn" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/hds-ipo.svg" width="48%" align="top" alt="HDS IPO (HDBS) · Built the IPO landing page and content editor and configured the IIS reverse proxy." title="HDS IPO (HDBS)"></a>
-  <a href="https://firebeat.uptech.vn" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/hanoi-firebeat.svg" width="48%" align="top" alt="Hanoi Firebeat · Built sponsorship and exhibitor pages, added a CMS content review workflow, and synchronized exhibitor logos." title="Hanoi Firebeat"></a>
-</p>
-
-<h2 id="projects"><img src="./img/headings/projects.svg" alt="Projects"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
-
-<p align="center">
-  <a href="https://uniwallet.site" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/uniwallet.svg" width="48%" align="top" alt="UniWallet · Full Stack Developer · Laravel, PHP, Blade, Bootstrap 5, MySQL · Built a multi-wallet platform that integrates MoMo, ZaloPay, and VNPay for top-ups, withdrawals, transfers, and bill payments." title="UniWallet"></a>
-  <a href="https://marketai.site" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/markai.svg" width="48%" align="top" alt="MarkAI · Developer · React, TypeScript, Vite, Python, FastAPI, SQLAlchemy, SQLite · Built a management platform for small shops covering point-of-sale transactions, products, inventory, orders, revenue, and profit tracking." title="MarkAI"></a>
-</p>
-
-<h2 id="technical-skills"><img src="./img/headings/technical-skills.svg" alt="Technical skills"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs&amp;theme=dark" width="40" height="40" align="middle" alt="C#" title="C#">
-  <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="40" height="40" align="middle" alt="C" title="C">
-  <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="40" height="40" align="middle" alt="C++" title="C++">
-  <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="40" height="40" align="middle" alt="Python" title="Python">
-  <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="40" height="40" align="middle" alt="JavaScript" title="JavaScript">
-  <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="40" height="40" align="middle" alt="TypeScript" title="TypeScript">
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="40" height="40" align="middle" alt="React" title="React">
-  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="40" height="40" align="middle" alt="Next.js" title="Next.js">
-  <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="40" height="40" align="middle" alt="HTML" title="HTML">
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="40" height="40" align="middle" alt="CSS" title="CSS">
-  <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" width="40" height="40" align="middle" alt="Bootstrap" title="Bootstrap">
-  <img src="./img/skills/sql.svg" width="40" height="40" align="middle" alt="SQL" title="SQL">
-  <img src="./img/skills/xaml.svg" width="40" height="40" align="middle" alt="XAML" title="XAML">
-  <img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" width="40" height="40" align="middle" alt=".NET" title=".NET">
-  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="40" height="40" align="middle" alt="Node.js" title="Node.js">
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="40" height="40" align="middle" alt="MySQL" title="MySQL">
-  <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="40" height="40" align="middle" alt="SQLite" title="SQLite">
-  <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="40" height="40" align="middle" alt="Git" title="Git">
-  <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="40" height="40" align="middle" alt="GitHub" title="GitHub">
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" width="40" height="40" align="middle" alt="Visual Studio" title="Visual Studio">
-  <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="40" height="40" align="middle" alt="Visual Studio Code" title="Visual Studio Code">
-  <img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" width="40" height="40" align="middle" alt="Vercel" title="Vercel">
-  <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="40" height="40" align="middle" alt="Firebase" title="Firebase">
-  <img src="./img/skills/aspnet.svg" width="40" height="40" align="middle" alt="ASP.NET" title="ASP.NET">
-  <img src="./img/skills/framework.svg" width="40" height="40" align="middle" alt=".NET Framework" title=".NET Framework">
-  <img src="./img/skills/mvvm.svg" width="40" height="40" align="middle" alt="MVVM" title="MVVM">
-  <img src="./img/skills/sql-server.svg" width="40" height="40" align="middle" alt="SQL Server" title="SQL Server">
-  <img src="./img/skills/render.svg" width="40" height="40" align="middle" alt="Render" title="Render">
-</p>
-
-<h2 id="publications"><img src="./img/headings/publications.svg" alt="Publications"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
-
-<details>
-<summary><strong>FAIR XIX (2026) · 2 papers</strong></summary>
-
-Both papers were presented at the 19th National Conference on Information Technology, FAIR XIX (2026).
-
-<p align="center">
-  <a href="./img/thanhTich_2026/Fair2026%20%282%29.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/fair-sft.svg" width="48%" align="top" alt="SFT: Fourier-Guided Starfish Optimization for 3D E-Commerce Packing · Lead author" title="SFT: Fourier-Guided Starfish Optimization for 3D E-Commerce Packing"></a>
-  <a href="./img/thanhTich_2026/Fair2026%20%281%29.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/fair-truck-loading.svg" width="48%" align="top" alt="Genetic Starfish Optimization for Constrained Three-Dimensional Truck Loading · Co-author" title="Genetic Starfish Optimization for Constrained Three-Dimensional Truck Loading"></a>
-</p>
-
-</details>
-
-<h2 id="achievements"><img src="./img/headings/achievements.svg" alt="Achievements"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
-
-<details>
-<summary><strong>HUIT Student Scientific Research Competition</strong></summary>
-
-<p align="center">
-  <a href="./img/thanhTich_2026/nckh_CapKhoa_2026_1.png" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/research-2026.svg" width="48%" align="top" alt="Apr 2026 · University-level finalist and Faculty of Information Technology consolation prize." title="Apr 2026"></a>
-  <a href="./img/thanhTich_2025/nckh_CapTruong_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/research-2025.svg" width="48%" align="top" alt="May 2025 · University-level consolation prize." title="May 2025"></a>
-</p>
-
-</details>
-
-<details>
-<summary><strong>HUIT Data Science Competition · Dec 2025</strong></summary>
-
-<p align="center">
-  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_1.png" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/rice-pest.svg" width="31%" align="top" alt="Rice pest detection · Finalist" title="Rice pest detection"></a>
-  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_2.png" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/skin-cancer.svg" width="31%" align="top" alt="Skin cancer classification · Finalist" title="Skin cancer classification"></a>
-  <a href="./img/thanhTich_2025/hocthuatDB_CapKhoa_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/profile-cards/database-design.svg" width="31%" align="top" alt="Database Design · Consolation prize" title="Database Design"></a>
-</p>
-
-</details>
-
-<h2 id="certificates"><img src="./img/headings/certificates.svg" alt="Certificates"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
-
-<details>
-<summary><strong>10 Google Professional Certificates</strong></summary>
-
-<p align="center">
-  <a href="./img/ChungChiGG/Professional/01-it-support.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/01-it-support.jpg" width="136" loading="lazy" alt="Google IT Support Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/02-data-analytics.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/02-data-analytics.jpg" width="136" loading="lazy" alt="Google Data Analytics Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" width="136" loading="lazy" alt="Google Advanced Data Analytics Professional Certificate"></a>
+  <a href="./img/thanhTich_2025/nckh_CapTruong_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-research-2025.svg" width="48%" alt="Research competition award ceremony, May 2025"></a>
+  <a href="./img/thanhTich_2026/nckh_CapKhoa_2026_1.png" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-research-2026.svg" width="48%" alt="Research competition certificate, April 2026"></a>
   <br>
-  <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/01-it-support.svg" width="136" alt="Verify IT Support on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/02-data-analytics.svg" width="136" alt="Verify Data Analytics on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/9VAR4VT8JLRM" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/03-advanced-data-analytics.svg" width="136" alt="Verify Advanced Data Analytics on Coursera"></a>
+  <a href="./img/thanhTich_2025/hocthuatDB_CapKhoa_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-database-design.svg" width="31%" alt="Database Design consolation prize"></a>
+  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_1.png" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-rice-pest.svg" width="31%" alt="Rice pest detection certificate"></a>
+  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_2.png" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-skin-cancer.svg" width="31%" alt="Skin cancer classification certificate"></a>
 </p>
 
+<h2 id="education"><img src="./img/room/education.svg" width="100%" alt="Education"></h2>
+
+<a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="./img/education/huit-seal.svg" width="72" align="left" alt="HUIT seal"></a>
+
+**Ho Chi Minh City University of Industry and Trade (HUIT)**<br>
+Information Technology, 2024–2028<br>
+GPA **3.78**/4.0
+
+<br clear="all">
+
+<h2 id="certificates"><img src="./img/room/certificates.svg" width="100%" alt="Certificates"></h2>
+
+Ten Google Professional Certificates. Select one to verify it on Coursera.
+
+<details>
+<summary><strong>Show all ten certificates</strong></summary>
+<br>
 <p align="center">
-  <a href="./img/ChungChiGG/Professional/04-business-intelligence.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/04-business-intelligence.jpg" width="136" loading="lazy" alt="Google Business Intelligence Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/05-cybersecurity.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/05-cybersecurity.jpg" width="136" loading="lazy" alt="Google Cybersecurity Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/06-ux-design.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/06-ux-design.jpg" width="136" loading="lazy" alt="Google UX Design Professional Certificate"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/01-it-support.jpg" width="18%" loading="lazy" alt="Verify Google IT Support on Coursera" title="IT Support"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/02-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Data Analytics on Coursera" title="Data Analytics"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/9VAR4VT8JLRM" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Advanced Data Analytics on Coursera" title="Advanced Data Analytics"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/6IK78EMEJHXL" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/04-business-intelligence.jpg" width="18%" loading="lazy" alt="Verify Google Business Intelligence on Coursera" title="Business Intelligence"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/HB7ZX6DJR656" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/05-cybersecurity.jpg" width="18%" loading="lazy" alt="Verify Google Cybersecurity on Coursera" title="Cybersecurity"></a>
   <br>
-  <a href="https://www.coursera.org/verify/professional-cert/6IK78EMEJHXL" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/04-business-intelligence.svg" width="136" alt="Verify Business Intelligence on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/HB7ZX6DJR656" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/05-cybersecurity.svg" width="136" alt="Verify Cybersecurity on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/ADDY4STVO74A" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/06-ux-design.svg" width="136" alt="Verify UX Design on Coursera"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/ADDY4STVO74A" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/06-ux-design.jpg" width="18%" loading="lazy" alt="Verify Google UX Design on Coursera" title="UX Design"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/CMV2EN0PYH48" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/07-project-management.jpg" width="18%" loading="lazy" alt="Verify Google Project Management on Coursera" title="Project Management"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/6K999EVPU1V0" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/08-ai.jpg" width="18%" loading="lazy" alt="Verify Google AI on Coursera" title="AI"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="18%" loading="lazy" alt="Verify Google Digital Marketing &amp; E-commerce on Coursera" title="Digital Marketing &amp; E-commerce"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="18%" loading="lazy" alt="Verify Google IT Automation with Python on Coursera" title="IT Automation with Python"></a>
 </p>
-
-<p align="center">
-  <a href="./img/ChungChiGG/Professional/07-project-management.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/07-project-management.jpg" width="100" loading="lazy" alt="Google Project Management Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/08-ai.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/08-ai.jpg" width="100" loading="lazy" alt="Google AI Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="100" loading="lazy" alt="Google Digital Marketing &amp; E-commerce Professional Certificate"></a>
-  <a href="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="100" loading="lazy" alt="Google IT Automation with Python Professional Certificate"></a>
-  <br>
-  <a href="https://www.coursera.org/verify/professional-cert/CMV2EN0PYH48" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/07-project-management.svg" width="100" alt="Verify Project Management on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/6K999EVPU1V0" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/08-ai.svg" width="100" alt="Verify AI on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/09-digital-marketing-and-ecommerce.svg" width="100" alt="Verify Digital Marketing &amp; E-commerce on Coursera"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/verify/10-it-automation-with-python.svg" width="100" alt="Verify IT Automation with Python on Coursera"></a>
-</p>
-
 </details>
 
-<h2 id="github-activity"><img src="./img/headings/github-activity.svg" alt="GitHub activity"><br><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></h2>
+<h2 id="github-activity"><img src="./img/room/activity.svg" width="100%" alt="GitHub activity"></h2>
 
-<a href="./profile-3d-contrib/profile-season.svg" target="_blank" rel="noopener noreferrer">
+<a href="./profile-3d-contrib/profile-night-view.svg" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
-    <img src="./profile-3d-contrib/profile-season.svg" width="100%" loading="lazy" alt="3D visualization of GIBOR06's GitHub contributions">
+    <img src="./profile-3d-contrib/profile-season.svg" width="100%" loading="lazy" alt="3D view of GIBOR06's GitHub contributions over the past year">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://streak-stats.demolab.com/?user=gibor06&amp;theme=github-dark-blue" target="_blank" rel="noopener noreferrer">
-    <img src="https://streak-stats.demolab.com/?user=gibor06&amp;theme=github-dark-blue" width="490" loading="lazy" alt="GitHub contribution totals, current streak, and longest streak">
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=gibor06&amp;background=1D1830&amp;border=1D1830&amp;stroke=584A75&amp;ring=F6B872&amp;fire=F6B872&amp;currStreakNum=FBEEDA&amp;sideNums=FBEEDA&amp;currStreakLabel=F6B872&amp;sideLabels=FBEEDA&amp;dates=BDAFD0" width="70%" loading="lazy" alt="GitHub contribution totals, current streak, and longest streak">
 </p>
-
-### GitHub achievements
 
 <p align="center">
-  <a href="https://github.com/gibor06?achievement=quickdraw&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="80" loading="lazy" alt="Quickdraw"></a>
-  &nbsp;
-  <a href="https://github.com/gibor06?achievement=pull-shark&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="80" loading="lazy" alt="Pull Shark ×2"></a>
-  &nbsp;
-  <a href="https://github.com/gibor06?achievement=yolo&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="80" loading="lazy" alt="YOLO"></a>
-  <br>
-  Quickdraw · Pull Shark ×2 · YOLO
+  <a href="https://github.com/gibor06?achievement=quickdraw&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="80" loading="lazy" alt="Quickdraw" title="Quickdraw"></a>
+  <a href="https://github.com/gibor06?achievement=pull-shark&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="80" loading="lazy" alt="Pull Shark, twice" title="Pull Shark ×2"></a>
+  <a href="https://github.com/gibor06?achievement=yolo&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="80" loading="lazy" alt="YOLO" title="YOLO"></a>
 </p>
 
-<p><img src="./img/headings/led-divider.svg" width="100%" height="6" alt=""></p>
+<a href="#top"><img src="./img/room/goodnight.svg" width="100%" alt="Thanks for stopping by. Back to top"></a>
 
 <p align="center">
-  <a href="#top"><strong>↑ Back to top</strong></a>
+  <img src="https://komarev.com/ghpvc/?username=gibor06&amp;color=8A5540&amp;style=flat-square&amp;label=Profile+views" alt="Profile views">
 </p>
-
-<p align="center">Thanks for stopping by!</p>
