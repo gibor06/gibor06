@@ -1,17 +1,19 @@
-<h1 id="top"><img src="./img/room/hero.svg" width="100%" alt="Trần Gia Bảo, Full Stack Developer. A pixel-art room on a rainy Saigon night: coding at a desk while a cat sleeps by the window."></h1>
+<!-- Images load from jsDelivr, pinned to a commit. After changing an image, push it, then replace the commit hash in this file. The 3D graph tracks main. -->
+
+<h1 id="top"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/hero.svg" width="100%" alt="Trần Gia Bảo, Full Stack Developer. A pixel-art room on a rainy Saigon night: coding at a desk while a cat sleeps by the window."></h1>
 
 I build web applications for sales and operations teams, integrate digital signing, and develop content management tools. I'm a third-year IT student at HUIT in Ho Chi Minh City and a software development collaborator at Uptech.
 
 <p align="center">
-  <a href="https://gibor06.github.io/" target="_blank" rel="noopener noreferrer"><img src="./img/room/sign-portfolio.svg" width="23%" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/gibor06/" target="_blank" rel="noopener noreferrer"><img src="./img/room/sign-linkedin.svg" width="23%" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/gibor06" target="_blank" rel="noopener noreferrer"><img src="./img/room/sign-facebook.svg" width="23%" alt="Facebook"></a>
-  <a href="mailto:gibor06.dev@gmail.com"><img src="./img/room/sign-email.svg" width="23%" alt="Email"></a>
+  <a href="https://gibor06.github.io/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/sign-portfolio.svg" width="23%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gibor06/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/sign-linkedin.svg" width="23%" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/gibor06" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/sign-facebook.svg" width="23%" alt="Facebook"></a>
+  <a href="mailto:gibor06.dev@gmail.com"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/sign-email.svg" width="23%" alt="Email"></a>
 </p>
 
-<h2 id="experience"><img src="./img/room/experience.svg" width="100%" alt="Experience"></h2>
+<h2 id="experience"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/experience.svg" width="100%" alt="Experience"></h2>
 
-### <img src="./img/room/logo-uptech.svg" width="32" align="middle" alt=""> Uptech Technology Solutions Co., Ltd.
+### <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/logo-uptech.svg" width="32" align="middle" alt=""> Uptech Technology Solutions Co., Ltd.
 
 Software Development Collaborator, August 2026 to present
 
@@ -20,7 +22,7 @@ Software Development Collaborator, August 2026 to present
 - **Uptech CRM:** built workflows for lead intake, quotations, receipt tracking, service handover, and renewal commissions. After the Cloudflare migration, fixed finance confirmation submissions while keeping server-side authorization checks.
 - **MISA eSign:** integrated digital signing for quotations, with version checks, transaction ID tracking, and provider error handling.
 
-<a href="https://hdbs.vn" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-hds-ipo.svg" width="36%" align="left" alt="HDS IPO (HDBS) logo on a monitor"></a>
+<a href="https://hdbs.vn" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/screen-hds-ipo.svg" width="36%" align="left" alt="HDS IPO (HDBS) logo on a monitor"></a>
 
 ### [HDS IPO (HDBS)](https://hdbs.vn)
 
@@ -30,7 +32,7 @@ Built the IPO landing page and its content editor, and configured the IIS revers
 
 <br clear="all">
 
-<a href="https://firebeat.uptech.vn" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-hanoi-firebeat.svg" width="36%" align="left" alt="Hanoi Firebeat logo on a monitor"></a>
+<a href="https://firebeat.uptech.vn" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/screen-hanoi-firebeat.svg" width="36%" align="left" alt="Hanoi Firebeat logo on a monitor"></a>
 
 ### [Hanoi Firebeat](https://firebeat.uptech.vn)
 
@@ -40,9 +42,9 @@ Built sponsorship and exhibitor pages, added a CMS content review workflow, and 
 
 <br clear="all">
 
-<h2 id="projects"><img src="./img/room/projects.svg" width="100%" alt="Projects"></h2>
+<h2 id="projects"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/projects.svg" width="100%" alt="Projects"></h2>
 
-<a href="https://uniwallet.site" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-uniwallet.svg" width="36%" align="left" alt="UniWallet logo on a monitor"></a>
+<a href="https://uniwallet.site" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/screen-uniwallet.svg" width="36%" align="left" alt="UniWallet logo on a monitor"></a>
 
 ### [UniWallet](https://uniwallet.site)
 
@@ -52,7 +54,7 @@ A multi-wallet platform that connects MoMo, ZaloPay, and VNPay for top-ups, with
 
 <br clear="all">
 
-<a href="https://marketai.site" target="_blank" rel="noopener noreferrer"><img src="./img/room/screen-markai.svg" width="36%" align="left" alt="MarkAI logo on a monitor"></a>
+<a href="https://marketai.site" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/screen-markai.svg" width="36%" align="left" alt="MarkAI logo on a monitor"></a>
 
 ### [MarkAI](https://marketai.site)
 
@@ -62,7 +64,7 @@ A management platform for small shops: point of sale, products, inventory, order
 
 <br clear="all">
 
-<h2 id="technical-skills"><img src="./img/room/skills.svg" width="100%" alt="Skills"></h2>
+<h2 id="technical-skills"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/skills.svg" width="100%" alt="Skills"></h2>
 
 <p>
   <strong>Languages</strong><br>
@@ -72,8 +74,8 @@ A management platform for small shops: point of sale, products, inventory, order
   <img src="https://skillicons.dev/icons?i=py&amp;theme=dark" width="44" height="44" alt="Python" title="Python">
   <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="44" height="44" alt="JavaScript" title="JavaScript">
   <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="44" height="44" alt="TypeScript" title="TypeScript">
-  <img src="./img/skills/sql.svg" width="44" height="44" alt="SQL" title="SQL">
-  <img src="./img/skills/xaml.svg" width="44" height="44" alt="XAML" title="XAML">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/sql.svg" width="44" height="44" alt="SQL" title="SQL">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/xaml.svg" width="44" height="44" alt="XAML" title="XAML">
 </p>
 
 <p>
@@ -89,9 +91,9 @@ A management platform for small shops: point of sale, products, inventory, order
   <strong>Back end</strong><br>
   <img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" width="44" height="44" alt=".NET" title=".NET">
   <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="44" height="44" alt="Node.js" title="Node.js">
-  <img src="./img/skills/aspnet.svg" width="44" height="44" alt="ASP.NET" title="ASP.NET">
-  <img src="./img/skills/framework.svg" width="44" height="44" alt=".NET Framework" title=".NET Framework">
-  <img src="./img/skills/mvvm.svg" width="44" height="44" alt="MVVM" title="MVVM">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/aspnet.svg" width="44" height="44" alt="ASP.NET" title="ASP.NET">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/framework.svg" width="44" height="44" alt=".NET Framework" title=".NET Framework">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/mvvm.svg" width="44" height="44" alt="MVVM" title="MVVM">
 </p>
 
 <p>
@@ -99,7 +101,7 @@ A management platform for small shops: point of sale, products, inventory, order
   <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="44" height="44" alt="MySQL" title="MySQL">
   <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="44" height="44" alt="SQLite" title="SQLite">
   <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="44" height="44" alt="Firebase" title="Firebase">
-  <img src="./img/skills/sql-server.svg" width="44" height="44" alt="SQL Server" title="SQL Server">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/sql-server.svg" width="44" height="44" alt="SQL Server" title="SQL Server">
 </p>
 
 <p>
@@ -109,10 +111,10 @@ A management platform for small shops: point of sale, products, inventory, order
   <img src="https://skillicons.dev/icons?i=visualstudio&amp;theme=dark" width="44" height="44" alt="Visual Studio" title="Visual Studio">
   <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="44" height="44" alt="Visual Studio Code" title="Visual Studio Code">
   <img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" width="44" height="44" alt="Vercel" title="Vercel">
-  <img src="./img/skills/render.svg" width="44" height="44" alt="Render" title="Render">
+  <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/skills/render.svg" width="44" height="44" alt="Render" title="Render">
 </p>
 
-<h2 id="publications"><img src="./img/room/publications.svg" width="100%" alt="Publications"></h2>
+<h2 id="publications"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/publications.svg" width="100%" alt="Publications"></h2>
 
 Two papers presented at FAIR XIX (2026), the 19th National Conference on Information Technology.
 
@@ -120,11 +122,11 @@ Two papers presented at FAIR XIX (2026), the 19th National Conference on Informa
 - **Genetic Starfish Optimization for Constrained Three-Dimensional Truck Loading**, co-author
 
 <p align="center">
-  <a href="./img/thanhTich_2026/Fair2026%20%282%29.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-fair-sft.svg" width="48%" alt="FAIR XIX certificate for the SFT paper"></a>
-  <a href="./img/thanhTich_2026/Fair2026%20%281%29.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-fair-truck-loading.svg" width="48%" alt="FAIR XIX certificate for the truck loading paper"></a>
+  <a href="./img/thanhTich_2026/Fair2026%20%282%29.jpg" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-fair-sft.svg" width="48%" alt="FAIR XIX certificate for the SFT paper"></a>
+  <a href="./img/thanhTich_2026/Fair2026%20%281%29.jpg" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-fair-truck-loading.svg" width="48%" alt="FAIR XIX certificate for the truck loading paper"></a>
 </p>
 
-<h2 id="achievements"><img src="./img/room/awards.svg" width="100%" alt="Awards"></h2>
+<h2 id="achievements"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/awards.svg" width="100%" alt="Awards"></h2>
 
 - **HUIT Student Scientific Research Competition, April 2026:** university-level finalist and Faculty of Information Technology consolation prize
 - **HUIT Student Scientific Research Competition, May 2025:** university-level consolation prize
@@ -132,17 +134,17 @@ Two papers presented at FAIR XIX (2026), the 19th National Conference on Informa
 - **HUIT Data Science Competition, December 2025:** finalist with two projects, rice pest detection and skin cancer classification
 
 <p align="center">
-  <a href="./img/thanhTich_2025/nckh_CapTruong_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-research-2025.svg" width="48%" alt="Research competition award ceremony, May 2025"></a>
-  <a href="./img/thanhTich_2026/nckh_CapKhoa_2026_1.png" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-research-2026.svg" width="48%" alt="Research competition certificate, April 2026"></a>
+  <a href="./img/thanhTich_2025/nckh_CapTruong_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-research-2025.svg" width="48%" alt="Research competition award ceremony, May 2025"></a>
+  <a href="./img/thanhTich_2026/nckh_CapKhoa_2026_1.png" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-research-2026.svg" width="48%" alt="Research competition certificate, April 2026"></a>
   <br>
-  <a href="./img/thanhTich_2025/hocthuatDB_CapKhoa_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-database-design.svg" width="31%" alt="Database Design consolation prize"></a>
-  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_1.png" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-rice-pest.svg" width="31%" alt="Rice pest detection certificate"></a>
-  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_2.png" target="_blank" rel="noopener noreferrer"><img src="./img/room/frame-skin-cancer.svg" width="31%" alt="Skin cancer classification certificate"></a>
+  <a href="./img/thanhTich_2025/hocthuatDB_CapKhoa_2025.jpg" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-database-design.svg" width="31%" alt="Database Design consolation prize"></a>
+  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_1.png" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-rice-pest.svg" width="31%" alt="Rice pest detection certificate"></a>
+  <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_2.png" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/frame-skin-cancer.svg" width="31%" alt="Skin cancer classification certificate"></a>
 </p>
 
-<h2 id="education"><img src="./img/room/education.svg" width="100%" alt="Education"></h2>
+<h2 id="education"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/education.svg" width="100%" alt="Education"></h2>
 
-<a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="./img/education/huit-seal.svg" width="72" align="left" alt="HUIT seal"></a>
+<a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/education/huit-seal.svg" width="72" align="left" alt="HUIT seal"></a>
 
 **Ho Chi Minh City University of Industry and Trade (HUIT)**<br>
 Information Technology, 2024–2028<br>
@@ -150,7 +152,7 @@ GPA **3.78**/4.0
 
 <br clear="all">
 
-<h2 id="certificates"><img src="./img/room/certificates.svg" width="100%" alt="Certificates"></h2>
+<h2 id="certificates"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/certificates.svg" width="100%" alt="Certificates"></h2>
 
 Ten Google Professional Certificates. Select one to verify it on Coursera.
 
@@ -158,26 +160,26 @@ Ten Google Professional Certificates. Select one to verify it on Coursera.
 <summary><strong>Show all ten certificates</strong></summary>
 <br>
 <p align="center">
-  <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/01-it-support.jpg" width="18%" loading="lazy" alt="Verify Google IT Support on Coursera" title="IT Support"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/02-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Data Analytics on Coursera" title="Data Analytics"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/9VAR4VT8JLRM" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Advanced Data Analytics on Coursera" title="Advanced Data Analytics"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/6IK78EMEJHXL" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/04-business-intelligence.jpg" width="18%" loading="lazy" alt="Verify Google Business Intelligence on Coursera" title="Business Intelligence"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/HB7ZX6DJR656" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/05-cybersecurity.jpg" width="18%" loading="lazy" alt="Verify Google Cybersecurity on Coursera" title="Cybersecurity"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/01-it-support.jpg" width="18%" loading="lazy" alt="Verify Google IT Support on Coursera" title="IT Support"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/02-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Data Analytics on Coursera" title="Data Analytics"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/9VAR4VT8JLRM" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/03-advanced-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Advanced Data Analytics on Coursera" title="Advanced Data Analytics"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/6IK78EMEJHXL" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/04-business-intelligence.jpg" width="18%" loading="lazy" alt="Verify Google Business Intelligence on Coursera" title="Business Intelligence"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/HB7ZX6DJR656" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/05-cybersecurity.jpg" width="18%" loading="lazy" alt="Verify Google Cybersecurity on Coursera" title="Cybersecurity"></a>
   <br>
-  <a href="https://www.coursera.org/verify/professional-cert/ADDY4STVO74A" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/06-ux-design.jpg" width="18%" loading="lazy" alt="Verify Google UX Design on Coursera" title="UX Design"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/CMV2EN0PYH48" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/07-project-management.jpg" width="18%" loading="lazy" alt="Verify Google Project Management on Coursera" title="Project Management"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/6K999EVPU1V0" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/08-ai.jpg" width="18%" loading="lazy" alt="Verify Google AI on Coursera" title="AI"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="18%" loading="lazy" alt="Verify Google Digital Marketing &amp; E-commerce on Coursera" title="Digital Marketing &amp; E-commerce"></a>
-  <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="./img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="18%" loading="lazy" alt="Verify Google IT Automation with Python on Coursera" title="IT Automation with Python"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/ADDY4STVO74A" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/06-ux-design.jpg" width="18%" loading="lazy" alt="Verify Google UX Design on Coursera" title="UX Design"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/CMV2EN0PYH48" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/07-project-management.jpg" width="18%" loading="lazy" alt="Verify Google Project Management on Coursera" title="Project Management"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/6K999EVPU1V0" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/08-ai.jpg" width="18%" loading="lazy" alt="Verify Google AI on Coursera" title="AI"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="18%" loading="lazy" alt="Verify Google Digital Marketing &amp; E-commerce on Coursera" title="Digital Marketing &amp; E-commerce"></a>
+  <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="18%" loading="lazy" alt="Verify Google IT Automation with Python on Coursera" title="IT Automation with Python"></a>
 </p>
 </details>
 
-<h2 id="github-activity"><img src="./img/room/activity.svg" width="100%" alt="GitHub activity"></h2>
+<h2 id="github-activity"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/activity.svg" width="100%" alt="GitHub activity"></h2>
 
 <a href="./profile-3d-contrib/profile-night-view.svg" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
-    <img src="./profile-3d-contrib/profile-season.svg" width="100%" loading="lazy" alt="3D view of GIBOR06's GitHub contributions over the past year">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/gibor06/gibor06@main/profile-3d-contrib/profile-night-view.svg">
+    <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@main/profile-3d-contrib/profile-season.svg" width="100%" loading="lazy" alt="3D view of GIBOR06's GitHub contributions over the past year">
   </picture>
 </a>
 
@@ -191,7 +193,7 @@ Ten Google Professional Certificates. Select one to verify it on Coursera.
   <a href="https://github.com/gibor06?achievement=yolo&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="80" loading="lazy" alt="YOLO" title="YOLO"></a>
 </p>
 
-<a href="#top"><img src="./img/room/goodnight.svg" width="100%" alt="Thanks for stopping by. Back to top"></a>
+<a href="#top"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@42bfa6b49e888779d1c85933e84297316105ad52/img/room/goodnight.svg" width="100%" alt="Thanks for stopping by. Back to top"></a>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=gibor06&amp;color=8A5540&amp;style=flat-square&amp;label=Profile+views" alt="Profile views">
