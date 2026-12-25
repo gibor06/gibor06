@@ -11,7 +11,11 @@ I build web applications for sales and operations teams, integrate digital signi
   <a href="mailto:gibor06.dev@gmail.com"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/sign-email.svg" width="23%" alt="Email"></a>
 </p>
 
-<h2 id="experience"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/experience.svg" width="100%" alt="Experience"></h2>
+Select a banner to open its section.
+
+<details id="experience">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/experience.svg" width="93%" align="middle" alt="Experience"></picture></summary>
+<br>
 
 ### <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/logo-uptech.svg" width="32" align="middle" alt=""> Uptech Technology Solutions Co., Ltd.
 
@@ -42,7 +46,11 @@ Built sponsorship and exhibitor pages, added a CMS content review workflow, and 
 
 <br clear="all">
 
-<h2 id="projects"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/projects.svg" width="100%" alt="Projects"></h2>
+</details>
+
+<details id="projects">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/projects.svg" width="93%" align="middle" alt="Projects"></picture></summary>
+<br>
 
 <a href="https://uniwallet.site" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/screen-uniwallet.svg" width="160" align="left" alt="UniWallet logo on a monitor"></a>
 
@@ -64,7 +72,11 @@ A management platform for small shops: point of sale, products, inventory, order
 
 <br clear="all">
 
-<h2 id="technical-skills"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/skills.svg" width="100%" alt="Skills"></h2>
+</details>
+
+<details id="technical-skills">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/skills.svg" width="93%" align="middle" alt="Skills"></picture></summary>
+<br>
 
 <p>
   <strong>Languages</strong><br>
@@ -114,7 +126,11 @@ A management platform for small shops: point of sale, products, inventory, order
   <img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/skills/render.svg" width="44" height="44" alt="Render" title="Render">
 </p>
 
-<h2 id="publications"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/publications.svg" width="100%" alt="Publications"></h2>
+</details>
+
+<details id="publications">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/publications.svg" width="93%" align="middle" alt="Publications"></picture></summary>
+<br>
 
 Two papers presented at FAIR XIX (2026), the 19th National Conference on Information Technology.
 
@@ -126,7 +142,11 @@ Two papers presented at FAIR XIX (2026), the 19th National Conference on Informa
   <a href="./img/thanhTich_2026/Fair2026%20%281%29.jpg" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/frame-fair-truck-loading.svg" width="48%" alt="FAIR XIX certificate for the truck loading paper"></a>
 </p>
 
-<h2 id="achievements"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/awards.svg" width="100%" alt="Awards"></h2>
+</details>
+
+<details id="achievements">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/awards.svg" width="93%" align="middle" alt="Awards"></picture></summary>
+<br>
 
 - **HUIT Student Scientific Research Competition, April 2026:** university-level finalist and Faculty of Information Technology consolation prize
 - **HUIT Student Scientific Research Competition, May 2025:** university-level consolation prize
@@ -142,7 +162,11 @@ Two papers presented at FAIR XIX (2026), the 19th National Conference on Informa
   <a href="./img/thanhTich_2025/khdl_CapKhoa_2025_2.png" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/frame-skin-cancer.svg" width="31%" alt="Skin cancer classification certificate"></a>
 </p>
 
-<h2 id="education"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/education.svg" width="100%" alt="Education"></h2>
+</details>
+
+<details id="education">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/education.svg" width="93%" align="middle" alt="Education"></picture></summary>
+<br>
 
 <a href="./img/education/huit.png" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/education/huit-seal.svg" width="72" align="left" alt="HUIT seal"></a>
 
@@ -152,13 +176,14 @@ GPA **3.78**/4.0
 
 <br clear="all">
 
-<h2 id="certificates"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/certificates.svg" width="100%" alt="Certificates"></h2>
+</details>
+
+<details id="certificates">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/certificates.svg" width="93%" align="middle" alt="Certificates"></picture></summary>
+<br>
 
 Ten Google Professional Certificates. Select one to verify it on Coursera.
 
-<details>
-<summary><strong>Show all ten certificates</strong></summary>
-<br>
 <p align="center">
   <a href="https://www.coursera.org/verify/professional-cert/PW41C6D5U1OB" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/ChungChiGG/Professional/01-it-support.jpg" width="18%" loading="lazy" alt="Verify Google IT Support on Coursera" title="IT Support"></a>
   <a href="https://www.coursera.org/verify/professional-cert/84F7RSSP0PY1" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/ChungChiGG/Professional/02-data-analytics.jpg" width="18%" loading="lazy" alt="Verify Google Data Analytics on Coursera" title="Data Analytics"></a>
@@ -172,9 +197,12 @@ Ten Google Professional Certificates. Select one to verify it on Coursera.
   <a href="https://www.coursera.org/verify/professional-cert/BINMZE9OCCEC" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/ChungChiGG/Professional/09-digital-marketing-and-ecommerce.jpg" width="18%" loading="lazy" alt="Verify Google Digital Marketing &amp; E-commerce on Coursera" title="Digital Marketing &amp; E-commerce"></a>
   <a href="https://www.coursera.org/verify/professional-cert/G6L2UEMK8F5J" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/ChungChiGG/Professional/10-it-automation-with-python.jpg" width="18%" loading="lazy" alt="Verify Google IT Automation with Python on Coursera" title="IT Automation with Python"></a>
 </p>
+
 </details>
 
-<h2 id="github-activity"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/activity.svg" width="100%" alt="GitHub activity"></h2>
+<details id="github-activity">
+<summary><picture><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/activity.svg" width="93%" align="middle" alt="GitHub activity"></picture></summary>
+<br>
 
 <a href="./profile-3d-contrib/profile-night-view.svg" target="_blank" rel="noopener noreferrer">
   <picture>
@@ -192,6 +220,8 @@ Ten Google Professional Certificates. Select one to verify it on Coursera.
   <a href="https://github.com/gibor06?achievement=pull-shark&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="80" loading="lazy" alt="Pull Shark, twice" title="Pull Shark ×2"></a>
   <a href="https://github.com/gibor06?achievement=yolo&amp;tab=achievements" target="_blank" rel="noopener noreferrer"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="80" loading="lazy" alt="YOLO" title="YOLO"></a>
 </p>
+
+</details>
 
 <a href="#top"><img src="https://cdn.jsdelivr.net/gh/gibor06/gibor06@1a71a5120f633e4b7736c7f6dd1a1328c2ab69d1/img/room/goodnight.svg" width="100%" alt="Thanks for stopping by. Back to top"></a>
 
