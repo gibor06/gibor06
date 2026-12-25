@@ -202,18 +202,19 @@ SCREENS = {"uniwallet": "img/projects/uniwallet.png", "markai": "img/projects/ma
 
 
 def screen(name, path):
-    W, H = 520, 350
+    # transparent space below the monitor keeps floated README text from wrapping under it
+    W, H = 520, 540
     im = Image.open(path).convert("RGBA")
     im = im.crop(im.getchannel("A").getbbox())
     im.thumbnail((740, 380), Image.LANCZOS)
     s = min(370 / im.width, 190 / im.height)
     w, h = im.width * s, im.height * s
     svg(f"screen-{name}", W, H, name,
-        f'<path fill="#4b4064" d="M8 8h504v284H8z"/><path fill="#75678f" d="M8 8h504v5H8z"/>'
+        f'<g transform="translate(0,26)"><path fill="#4b4064" d="M8 8h504v284H8z"/><path fill="#75678f" d="M8 8h504v5H8z"/>'
         f'<path fill="#fffdf9" d="M22 22h476v252H22z"/>'
         f'<image x="{(W-w)/2:.1f}" y="{148-h/2:.1f}" width="{w:.1f}" height="{h:.1f}" href="{uri(im, 92)}"/>'
         f'<path fill="{LEAF}" d="M484 280h8v5h-8z"/>'
-        f'<path fill="#3a3150" d="M224 292h72v36h-72z"/><path fill="#4b4064" d="M168 328h184v14H168z"/>')
+        f'<path fill="#3a3150" d="M224 292h72v36h-72z"/><path fill="#4b4064" d="M168 328h184v14H168z"/></g>')
 
 
 def uptech():
